@@ -1,7 +1,7 @@
 # O que entregar, para quais maquinas e em qual pasta.
 # Aumente a versao a cada mudanca: uma versao publicada nao pode ser alterada.
 package: lab-scripts
-version: "1.1.0"
+version: "1.2.0"
 environment: lab
 targets:
   - group: wincc-integration
